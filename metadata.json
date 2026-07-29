@@ -1,0 +1,6 @@
+{
+  "name": "WBMOCKTEST.IN",
+  "description": "Bengali Government Job Notifications, Exam Preparation, Mock Test & Previous Year Question Paper PDFs portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
